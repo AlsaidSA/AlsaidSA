@@ -14,8 +14,9 @@ My background is in software development and IT, with 3+ years building web and 
 ## Featured work
 
 - **[arabic-rag-eval](https://github.com/AlsaidSA/arabic-rag-eval)** — Arabic text normalization, BM25 retrieval with cited answers, and an evaluation harness (Recall@k, MRR, citation coverage) for Arabic/English RAG. Python, FastAPI, tests included.
+- **[riyadh-livability-api](https://github.com/AlsaidSA/riyadh-livability-api)** — transparent livability scoring for 12 Riyadh areas from real OpenStreetMap data, with a FastAPI service, a static demo with weight sliders, and tests. The methodology and its limits are documented in the repo.
 - **[YourOwnRAG](https://github.com/AlsaidSA/YourOwnRAG)** — a self-hosted RAG platform I'm developing from the RAGFlow codebase, with a new web console and a focus on running your own data and models.
-- More projects, including my Multi-AI Orchestration Platform, the Riyadh District Index, and DonCare, are on my portfolio: [alsaid.me](https://alsaid.me)
+- More projects, including my Multi-AI Orchestration Platform and DonCare, are on my portfolio: [alsaid.me](https://alsaid.me)
 
 ## Certifications
 
